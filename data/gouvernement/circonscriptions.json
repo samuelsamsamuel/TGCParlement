@@ -5036,15 +5036,6 @@
 "fin": null
 }
 ],
-"2417": [
-{
-"departement": "Indre-et-Loire",
-"code_dep": "37",
-"num": "3",
-"debut": "2002-06-19",
-"fin": "2007-06-19"
-}
-],
 "10727": [
 {
 "departement": "Pyrénées-Orientales",
@@ -9531,14 +9522,14 @@
 "code_dep": "28",
 "num": "4",
 "debut": "2024-07-07",
-"fin": null
+"fin": "2026-11-30"
 },
 {
 "departement": "Eure-et-Loir",
 "code_dep": "28",
 "num": "4",
 "debut": "2024-07-07",
-"fin": null
+"fin": "2026-11-30"
 }
 ],
 "19952": [
@@ -17483,6 +17474,20 @@
 "num": "4",
 "debut": "2022-06-19",
 "fin": "2024-02-11"
+},
+{
+"departement": "Eure-et-Loir",
+"code_dep": "28",
+"num": "4",
+"debut": "2024-07-07",
+"fin": null
+},
+{
+"departement": "Eure-et-Loir",
+"code_dep": "28",
+"num": "4",
+"debut": "2024-07-07",
+"fin": null
 }
 ],
 "19254": [
@@ -21223,15 +21228,15 @@
 "departement": "Moselle",
 "code_dep": "57",
 "num": "7",
-"debut": "2024-06-30",
-"fin": null
+"debut": "2022-06-19",
+"fin": "2024-06-09"
 },
 {
 "departement": "Moselle",
 "code_dep": "57",
 "num": "7",
-"debut": "2022-06-19",
-"fin": "2024-06-09"
+"debut": "2024-06-30",
+"fin": null
 },
 {
 "departement": "Moselle",

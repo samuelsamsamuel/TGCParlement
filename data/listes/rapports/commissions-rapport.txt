@@ -1,11 +1,11 @@
-Cartes avec au moins une commission : 3283 ; périodes après fusion : 14887
+Cartes avec au moins une commission : 3282 ; périodes après fusion : 14896
 Les commissions aux attributions mixtes reçoivent chaque famille nommée dans leur intitulé officiel : la commission des affaires étrangères du Sénat, qui suit aussi la défense (« affaires étrangères, défense et forces armées »), n'a dans l'export du Sénat que l'intitulé court « commission des affaires étrangères » et reçoit donc aussi la famille défense ; à l'Assemblée, la commission des affaires culturelles, familiales et sociales (2002-2009) relève de la culture et des affaires sociales, celle des affaires économiques, de l'environnement et du territoire (2002-2009) de l'économie et des territoires.
 
-Sénat : ODSEN_COMS.csv, 21328 lignes ; colonnes : Matricule | Qualité | Nom usuel | Prénom usuel | État Sénateur | Nom commission | Type commission | Id d'appartenance | Début d'appartenance | Fin d'appartenance | Id de fonction | Début de fonction | Fin de fonction | Fonction
+Sénat : ODSEN_COMS.csv, 21329 lignes ; colonnes : Matricule | Qualité | Nom usuel | Prénom usuel | État Sénateur | Nom commission | Type commission | Id d'appartenance | Début d'appartenance | Fin d'appartenance | Id de fonction | Début de fonction | Fin de fonction | Fonction
   appartenances retenues : 3403 ; matricules sans carte : 0
-Fichier lu : https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip (13754355 octets, essai 1)
-Assemblée : mandats COMPER retenus 26775 ; qualités : Membre (24965), Secrétaire (850), Vice-Président (698), Rapporteur spécial (103), Président (85), — (54), Rapporteur général (20)
-  députés non rattachés à une carte : 28
+Fichier lu : https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip (13755244 octets, essai 1)
+Assemblée : mandats COMPER retenus 26801 ; qualités : Membre (24993), Secrétaire (850), Vice-Président (697), Rapporteur spécial (102), Président (85), — (54), Rapporteur général (20)
+  députés non rattachés à une carte : 29
     Anne-Sophie Frigout (1991-04-11)
     Antoine Valentin (1992-10-16)
     Augustin Bonrepaux (1936-08-11)
@@ -22,6 +22,7 @@ Assemblée : mandats COMPER retenus 26775 ; qualités : Membre (24965), Secréta
     Isabelle Delyon (1955-08-03)
     Isabelle Vasseur (1959-04-10)
     Jacqueline Fraysse (1947-02-25)
+    Jean-Jacques Descamps (1935-03-23)
     Jean-Pierre Pont (1950-05-09)
     Laurence Gardet (1969-06-01)
     Ludovic Loquet (1965-02-04)
@@ -42,10 +43,10 @@ Intitulés (chambre, cartes, familles) :
   Assemblée : Commission des affaires sociales (842) -> affaires-sociales
   Assemblée : Commission des affaires économiques (805) -> economie
   Assemblée : Commission des affaires économiques, de l'environnement et du territoire (250) -> economie, territoires
-  Assemblée : Commission des affaires étrangères (764) -> affaires-etrangeres
-  Assemblée : Commission des finances, de l'économie générale et du contrôle budgétaire (858) -> finances, economie
+  Assemblée : Commission des affaires étrangères (765) -> affaires-etrangeres
+  Assemblée : Commission des finances, de l'économie générale et du contrôle budgétaire (857) -> finances, economie
   Assemblée : Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (893) -> lois
-  Assemblée : Commission du développement durable et de l'aménagement du territoire (812) -> territoires
+  Assemblée : Commission du développement durable et de l'aménagement du territoire (813) -> territoires
   Sénat : Commission de l'aménagement du territoire et du développement durable (185) -> territoires
   Sénat : Commission de l'économie (233) -> economie
   Sénat : Commission de la culture (350) -> culture-education
