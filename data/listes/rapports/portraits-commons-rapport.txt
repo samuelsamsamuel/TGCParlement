@@ -1,8 +1,7 @@
-Portraits Commons : 2 cartes, sur 7326 cartes sans portrait rattachées à Wikidata par identifiant officiel (7384 cartes sans portrait en tout) ; éléments sondés cette fois : 7321, restant à sonder ou en erreur : 0
+Portraits Commons : 1 cartes, sur 7185 cartes sans portrait rattachées à Wikidata par identifiant officiel (7242 cartes sans portrait en tout) ; éléments sondés cette fois : 7180, restant à sonder ou en erreur : 0
 
 Retenus :
 13736	Louis, François, Antoine Arbogast	Q2572301	Antoine Arbogast.png
-S21682D	Frédéric Duché	Q63764349	Frédéric DUCHÉ.jpg
 
 Écartés :
 Q1096895	Claude-Louis-Michel de Sacy - L'Esclavage des Américains et des nègres. Piece qui a concouru pour le prix de l'Académie françoise, 1775.pdf	format

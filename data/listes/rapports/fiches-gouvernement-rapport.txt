@@ -46,11 +46,11 @@ Cartes par thème et par nombre d'étoiles (1, 2, 3) :
   Handicap et dépendance : 194 / 29 / 19
   Droits des femmes et égalité : 196 / 22 / 17
   Agriculture : 328 / 34 / 54
-  Transports : 169 / 36 / 49
-  Mer : 169 / 29 / 15
-  Logement et ville : 420 / 52 / 64
-  Écologie et énergie : 166 / 35 / 43
-  Aménagement et collectivités : 345 / 53 / 70
+  Transports : 170 / 36 / 49
+  Mer : 170 / 29 / 15
+  Logement et ville : 421 / 52 / 64
+  Écologie et énergie : 167 / 35 / 43
+  Aménagement et collectivités : 346 / 53 / 70
   Auvergne-Rhône-Alpes : 1127 / 1159 / 0
   Bourgogne-Franche-Comté : 630 / 609 / 0
   Bretagne : 536 / 514 / 0
