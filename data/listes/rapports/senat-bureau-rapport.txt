@@ -1,10 +1,10 @@
-Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8689247 octets ; export_sens.sql (61054255 octets, 2026-12-5)
+Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8691486 octets ; export_sens.sql (61067460 octets, 2026-12-6)
 
 # 95 tables
-  activite                     43713 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences
+  activite                     43718 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences
   activite_delegation           3303 lignes  Délégations au cours d'une activité faisant l'objet d'un relevé de présences.
   activite_loi                  5416 lignes  Liens optionnels vers les textes examinés lors d'une activité.
-  activite_participant        694101 lignes  Participants à une activité.
+  activite_participant        694362 lignes  Participants à une activité.
   activite_senateur            11227 lignes  Activité personnelles saisies par un Sénateur
   activites_liees                326 lignes  Table de regroupement d'activités. Permet notamment de modéliser les réunions communes entre commissions.
   actpro                          41 lignes  Activités socio-professionnelles
