@@ -1,10 +1,10 @@
-Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8691486 octets ; export_sens.sql (61067460 octets, 2026-12-6)
+Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8692713 octets ; export_sens.sql (61082537 octets, 2026-12-7)
 
 # 95 tables
-  activite                     43718 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences
+  activite                     43725 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences
   activite_delegation           3303 lignes  Délégations au cours d'une activité faisant l'objet d'un relevé de présences.
   activite_loi                  5416 lignes  Liens optionnels vers les textes examinés lors d'une activité.
-  activite_participant        694362 lignes  Participants à une activité.
+  activite_participant        694636 lignes  Participants à une activité.
   activite_senateur            11227 lignes  Activité personnelles saisies par un Sénateur
   activites_liees                326 lignes  Table de regroupement d'activités. Permet notamment de modéliser les réunions communes entre commissions.
   actpro                          41 lignes  Activités socio-professionnelles
@@ -37,7 +37,7 @@ Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8691486 octets ; 
   fonmemcom                    21377 lignes  Fonctions des membres de Commission
   fonmemdelega                  3924 lignes  Fonctions des membres de délégation
   fonmemgrppol                  3749 lignes  Fonctions des membres de groupe politique
-  fonmemgrpsen                 40837 lignes  Fonction d'un membre d'un groupe sénatorial
+  fonmemgrpsen                 40842 lignes  Fonction d'un membre d'un groupe sénatorial
   fonmemorg                       17 lignes  Fonctions membres d'organisme
   fonorg                          15 lignes  Fonctions dans les organismes
   grppol                          29 lignes  Groupes Politiques
@@ -53,7 +53,7 @@ Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8691486 octets ; 
   memdelega                     2881 lignes  Membres de délégation
   memextpar                     4570 lignes  Membre organisme extra-parlementaire
   memgrppol                     3587 lignes  Membres de groupe politique
-  memgrpsen                    33422 lignes  Membre groupe sénatorial
+  memgrpsen                    33427 lignes  Membre groupe sénatorial
   memorg                          17 lignes  Membres d'organisme
   minind                         396 lignes  Ministre
   mismin                          40 lignes  Missions et Ministères
