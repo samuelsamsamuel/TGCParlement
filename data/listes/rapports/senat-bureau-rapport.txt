@@ -1,12 +1,12 @@
-Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8697733 octets ; export_sens.sql (61114167 octets, 2026-12-8)
+Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8779467 octets ; export_sens.sql (61708631 octets, 2026-12-9)
 
 # 95 tables
-  activite                     43737 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences
-  activite_delegation           3313 lignes  Délégations au cours d'une activité faisant l'objet d'un relevé de présences.
-  activite_loi                  5416 lignes  Liens optionnels vers les textes examinés lors d'une activité.
-  activite_participant        695049 lignes  Participants à une activité.
+  activite                     47553 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences
+  activite_delegation           3321 lignes  Délégations au cours d'une activité faisant l'objet d'un relevé de présences.
+  activite_loi                  5419 lignes  Liens optionnels vers les textes examinés lors d'une activité.
+  activite_participant        695609 lignes  Participants à une activité.
   activite_senateur            11227 lignes  Activité personnelles saisies par un Sénateur
-  activites_liees                326 lignes  Table de regroupement d'activités. Permet notamment de modéliser les réunions communes entre commissions.
+  activites_liees                328 lignes  Table de regroupement d'activités. Permet notamment de modéliser les réunions communes entre commissions.
   actpro                          41 lignes  Activités socio-professionnelles
   adresse                        203 lignes  Adresses de Point de contact similiare à ADR (adresses)
   asster                          17 lignes  Assemblée territoriale
@@ -25,7 +25,7 @@ Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8697733 octets ; 
   eludiv                           3 lignes  Elus divers
   elueur                          41 lignes  ELU européen
   elusen                        3735 lignes  Mandats Sénateurs
-  elutit                       30805 lignes  Titres des élus
+  elutit                       30806 lignes  Titres des élus
   etadebman                       12 lignes  Etat début mandat
   etafinman                       25 lignes  Etat fin de mandat
   etasen                           8 lignes  Etat Sénateur
@@ -34,10 +34,10 @@ Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8697733 octets ; 
   fondelega                       19 lignes  Fonctions dans les délégations
   fongrppol                        6 lignes  Fonctions de groupe politique
   fongrpsen                       16 lignes  Fonction dans le groupe sénatorial
-  fonmemcom                    21405 lignes  Fonctions des membres de Commission
-  fonmemdelega                  3925 lignes  Fonctions des membres de délégation
+  fonmemcom                    21411 lignes  Fonctions des membres de Commission
+  fonmemdelega                  3926 lignes  Fonctions des membres de délégation
   fonmemgrppol                  3749 lignes  Fonctions des membres de groupe politique
-  fonmemgrpsen                 40848 lignes  Fonction d'un membre d'un groupe sénatorial
+  fonmemgrpsen                 40886 lignes  Fonction d'un membre d'un groupe sénatorial
   fonmemorg                       17 lignes  Fonctions membres d'organisme
   fonorg                          15 lignes  Fonctions dans les organismes
   grppol                          29 lignes  Groupes Politiques
@@ -50,10 +50,10 @@ Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8697733 octets ; 
   mandat_local                  5381 lignes  
   mel                             80 lignes  Mels d'adresse de sénateurs
   memcom                       18027 lignes  Membres de commission
-  memdelega                     2882 lignes  Membres de délégation
+  memdelega                     2883 lignes  Membres de délégation
   memextpar                     4570 lignes  Membre organisme extra-parlementaire
   memgrppol                     3587 lignes  Membres de groupe politique
-  memgrpsen                    33433 lignes  Membre groupe sénatorial
+  memgrpsen                    33471 lignes  Membre groupe sénatorial
   memorg                          17 lignes  Membres d'organisme
   minind                         396 lignes  Ministre
   mismin                          40 lignes  Missions et Ministères

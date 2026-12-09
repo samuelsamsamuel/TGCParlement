@@ -18097,15 +18097,6 @@
 ],
 "S20028X": [
 {
-"commission": "Commission des affaires économiques",
-"familles": [
-"economie"
-],
-"chambre": "Sénat",
-"debut": "2020-10-06",
-"fin": null
-},
-{
 "commission": "Commission de l'aménagement du territoire et du développement durable",
 "familles": [
 "territoires"
@@ -18113,6 +18104,15 @@
 "chambre": "Sénat",
 "debut": "2020-10-06",
 "fin": "2020-10-06"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Sénat",
+"debut": "2020-10-06",
+"fin": null
 }
 ],
 "S21732V": [
@@ -27928,7 +27928,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires étrangères",
@@ -28037,6 +28037,15 @@
 "chambre": "Assemblée",
 "debut": "2026-10-07",
 "fin": "2026-10-12"
+},
+{
+"commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+"familles": [
+"lois"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19697": [
@@ -28698,7 +28707,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
@@ -28790,7 +28799,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-18",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19182": [
@@ -32142,7 +32151,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires étrangères",
@@ -32233,6 +32242,15 @@
 "chambre": "Assemblée",
 "debut": "2026-10-14",
 "fin": "2026-10-14"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19776": [
@@ -32593,6 +32611,15 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
+"fin": "2026-12-08"
+},
+{
+"commission": "Commission des affaires étrangères",
+"familles": [
+"affaires-etrangeres"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
 "fin": null
 }
 ],
@@ -36343,7 +36370,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires étrangères",
@@ -36516,6 +36543,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-25",
 "fin": "2026-11-25"
+},
+{
+"commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+"familles": [
+"lois"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19596": [
@@ -42844,7 +42880,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -42862,7 +42898,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19835": [
@@ -45856,7 +45892,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -45932,6 +45968,16 @@
 "chambre": "Assemblée",
 "debut": "2026-11-25",
 "fin": "2026-11-25"
+},
+{
+"commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
+"familles": [
+"finances",
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19982": [
@@ -50888,7 +50934,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-04-09",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires économiques",
@@ -50916,6 +50962,15 @@
 "chambre": "Assemblée",
 "debut": "2026-10-29",
 "fin": "2026-10-29"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "4375": [
@@ -51461,7 +51516,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-09-05",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des affaires économiques",
@@ -51470,7 +51525,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19481": [
@@ -53975,7 +54030,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires sociales",
@@ -54104,6 +54159,16 @@
 "chambre": "Assemblée",
 "debut": "2026-11-18",
 "fin": "2026-12-02"
+},
+{
+"commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
+"familles": [
+"finances",
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19644": [
@@ -54168,7 +54233,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires étrangères",
@@ -54417,6 +54482,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-24",
 "fin": "2026-11-24"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "1396": [
@@ -57270,7 +57344,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires culturelles et de l'éducation",
@@ -57280,6 +57354,15 @@
 "chambre": "Assemblée",
 "debut": "2025-06-14",
 "fin": "2025-06-17"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19803": [
@@ -58058,7 +58141,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-11-13",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -58095,6 +58178,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-18",
 "fin": "2026-11-18"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "10043": [
@@ -63757,7 +63849,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission de la défense nationale et des forces armées",
@@ -63961,6 +64053,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-25",
 "fin": "2026-11-26"
+},
+{
+"commission": "Commission de la défense nationale et des forces armées",
+"familles": [
+"defense"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19141": [
@@ -68303,7 +68404,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission de la défense nationale et des forces armées",
@@ -68412,7 +68513,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19658": [
@@ -69686,7 +69787,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires économiques",
@@ -69839,7 +69940,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-10",
-"fin": "2026-12-02"
+"fin": null
 }
 ],
 "7478": [
@@ -73593,7 +73694,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission de la défense nationale et des forces armées",
@@ -73603,6 +73704,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-21",
 "fin": "2026-11-25"
+},
+{
+"commission": "Commission des affaires étrangères",
+"familles": [
+"affaires-etrangeres"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19040": [
@@ -74032,7 +74142,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-09-05",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires économiques",
@@ -74042,6 +74152,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-07",
 "fin": "2026-11-09"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19213": [
@@ -74297,7 +74416,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
@@ -74436,6 +74555,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-10",
 "fin": "2026-11-10"
+},
+{
+"commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+"familles": [
+"lois"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "18555": [
@@ -76041,7 +76169,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-10-01",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires culturelles et de l'éducation",
@@ -76051,6 +76179,15 @@
 "chambre": "Assemblée",
 "debut": "2026-02-03",
 "fin": "2026-02-12"
+},
+{
+"commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+"familles": [
+"lois"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19771": [
@@ -76466,6 +76603,15 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
+"fin": "2026-12-08"
+},
+{
+"commission": "Commission des affaires culturelles et de l'éducation",
+"familles": [
+"culture-education"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
 "fin": null
 }
 ],
@@ -80587,7 +80733,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -80706,7 +80852,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19645": [
@@ -82450,7 +82596,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission de la défense nationale et des forces armées",
@@ -82568,7 +82714,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19984": [
@@ -82607,7 +82753,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-11-13",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -82654,6 +82800,15 @@
 "chambre": "Assemblée",
 "debut": "2026-06-09",
 "fin": "2026-07-01"
+},
+{
+"commission": "Commission du développement durable et de l'aménagement du territoire",
+"familles": [
+"territoires"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "18408": [
@@ -85462,7 +85617,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-05-06",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
@@ -85481,6 +85636,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-07",
 "fin": "2026-11-09"
+},
+{
+"commission": "Commission de la défense nationale et des forces armées",
+"familles": [
+"defense"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "10682": [
@@ -86666,7 +86830,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-11-28",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission de la défense nationale et des forces armées",
@@ -86694,6 +86858,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-18",
 "fin": "2026-11-18"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "2199": [
@@ -88906,7 +89079,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-07",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -88915,7 +89088,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-10",
-"fin": "2026-11-18"
+"fin": null
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -105871,6 +106044,15 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
+"fin": "2026-12-08"
+},
+{
+"commission": "Commission du développement durable et de l'aménagement du territoire",
+"familles": [
+"territoires"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
 "fin": null
 }
 ],
@@ -106142,7 +106324,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires culturelles et de l'éducation",
@@ -106235,6 +106417,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-07",
 "fin": "2026-11-09"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "20041": [
@@ -107510,7 +107701,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des affaires économiques",
@@ -107547,7 +107738,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-07",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "6267": [
@@ -109978,7 +110169,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
@@ -110070,6 +110261,15 @@
 "chambre": "Assemblée",
 "debut": "2026-10-21",
 "fin": "2026-10-21"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19176": [
@@ -112732,7 +112932,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-04-26",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires étrangères",
@@ -112750,7 +112950,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-07",
-"fin": "2026-11-09"
+"fin": null
 }
 ],
 "19729": [
@@ -112807,7 +113007,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires économiques",
@@ -113009,7 +113209,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-18",
-"fin": "2026-12-02"
+"fin": null
 }
 ],
 "19533": [
@@ -114245,7 +114445,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -114292,6 +114492,15 @@
 "chambre": "Assemblée",
 "debut": "2026-01-27",
 "fin": "2026-01-27"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19883": [
@@ -114556,7 +114765,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -114677,6 +114886,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-25",
 "fin": "2026-11-25"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19052": [
@@ -116310,7 +116528,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-01-25",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -116457,6 +116675,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-24",
 "fin": "2026-11-24"
+},
+{
+"commission": "Commission du développement durable et de l'aménagement du territoire",
+"familles": [
+"territoires"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19164": [
@@ -117720,6 +117947,15 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-10",
+"fin": "2026-12-08"
+},
+{
+"commission": "Commission du développement durable et de l'aménagement du territoire",
+"familles": [
+"territoires"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
 "fin": null
 }
 ],
@@ -118550,7 +118786,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -118662,7 +118898,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-10-07",
-"fin": "2026-11-26"
+"fin": null
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -118924,7 +119160,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-04-28",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
@@ -119006,7 +119242,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "19094": [
@@ -120907,7 +121143,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-10-14",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires économiques",
@@ -120980,6 +121216,15 @@
 "chambre": "Assemblée",
 "debut": "2026-09-30",
 "fin": "2026-09-30"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19298": [
@@ -124487,6 +124732,15 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
+"fin": "2026-12-08"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
 "fin": null
 }
 ],
@@ -131726,6 +131980,15 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
+"fin": "2026-12-08"
+},
+{
+"commission": "Commission des affaires sociales",
+"familles": [
+"affaires-sociales"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
 "fin": null
 }
 ],
@@ -132789,7 +133052,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des affaires sociales",
@@ -132872,7 +133135,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-10",
-"fin": "2026-11-10"
+"fin": null
 },
 {
 "commission": "Commission de la défense nationale et des forces armées",
@@ -133193,7 +133456,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -133340,6 +133603,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-18",
 "fin": "2026-11-26"
+},
+{
+"commission": "Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+"familles": [
+"lois"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "18521": [
@@ -135966,7 +136238,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-10-23",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -136089,6 +136361,15 @@
 "chambre": "Assemblée",
 "debut": "2026-11-25",
 "fin": "2026-11-25"
+},
+{
+"commission": "Commission de la défense nationale et des forces armées",
+"familles": [
+"defense"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "17387": [
@@ -138077,7 +138358,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-04-29",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des affaires économiques",
@@ -138132,7 +138413,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "18531": [
@@ -139449,7 +139730,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission du développement durable et de l'aménagement du territoire",
@@ -139614,6 +139895,16 @@
 "chambre": "Assemblée",
 "debut": "2026-11-10",
 "fin": "2026-11-10"
+},
+{
+"commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
+"familles": [
+"finances",
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "18394": [
@@ -141177,7 +141468,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-01-25",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des affaires sociales",
@@ -141276,7 +141567,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-11-07",
-"fin": null
+"fin": "2026-12-08"
 }
 ],
 "18458": [
@@ -142433,7 +142724,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2025-12-24",
-"fin": null
+"fin": "2026-12-08"
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -142444,6 +142735,15 @@
 "chambre": "Assemblée",
 "debut": "2026-05-13",
 "fin": "2026-05-18"
+},
+{
+"commission": "Commission des affaires économiques",
+"familles": [
+"economie"
+],
+"chambre": "Assemblée",
+"debut": "2026-12-09",
+"fin": null
 }
 ],
 "19161": [
