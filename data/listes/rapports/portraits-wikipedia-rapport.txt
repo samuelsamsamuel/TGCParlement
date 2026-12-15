@@ -1,4 +1,4 @@
-Portraits Wikipédia : 1 retenus, 577 écartés, sur 7871 cartes sans portrait ayant un article rattaché par identifiant officiel (8186 cartes sans portrait en tout)
+Portraits Wikipédia : 1 retenus, 578 écartés, sur 7871 cartes sans portrait ayant un article rattaché par identifiant officiel (8186 cartes sans portrait en tout)
 
 Retenus :
 S20066E	Annick Jacquemet	Annick Jacquemet (2026-06-20).jpg
@@ -492,6 +492,7 @@ S20066E	Annick Jacquemet	Annick Jacquemet (2026-06-20).jpg
 18285	Armand Brunet de Villeneuve	Cimetière_vieux_de_Béziers_-_tombe_d’Armand_Brunet_de_Villeuneuve_et_Agathe_de_Bastard_d'Estang.jpg	nom de fichier
 19983	Julie Ozenne	Julie_Ozenne.jpg	la fiche Commons ne dit pas représenter la personne
 20058	Marie-Philippe Lubet	Image_manquante.png	la fiche Commons ne dit pas représenter la personne
+2923	Émile Faure (homme politique, 1890-1940)	Emile_Faure_(photographie_de_(...)Agence_Rol_btv1b53255114m.jpg	la fiche Commons ne dit pas représenter la personne
 301	Émile Aymé de La Chevrelière	Blason_de_la_famille_Aymé_de_La_Chevrelière.svg	format
 302	Jean-Marie Aymé de La Chevrelière	Blason_de_la_famille_Aymé_de_La_Chevrelière.svg	format
 3484	Henri Gorce-Franklin	HC_GORCE-FRANKLIN_H_CIM-Neuilly-Nouveau_2015-10.jpg	nom de fichier

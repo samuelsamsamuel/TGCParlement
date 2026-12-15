@@ -24,16 +24,16 @@ Cartes par thème et par nombre d'étoiles (1, 2, 3) :
   Relations avec le Parlement : 186 / 228 / 283
   Budget : 157 / 38 / 27
   Économie : 405 / 60 / 71
-  Commerce extérieur : 514 / 47 / 23
+  Commerce extérieur : 515 / 47 / 23
   Industrie : 330 / 37 / 52
   Commerce, artisanat et consommation : 327 / 52 / 41
   Tourisme : 329 / 39 / 32
   Postes et numérique : 329 / 30 / 37
-  Diplomatie : 194 / 35 / 36
-  Europe : 198 / 20 / 30
-  Coopération et francophonie : 192 / 30 / 36
-  Défense : 180 / 45 / 49
-  Anciens combattants et mémoire : 177 / 28 / 38
+  Diplomatie : 195 / 35 / 36
+  Europe : 199 / 20 / 30
+  Coopération et francophonie : 193 / 30 / 36
+  Défense : 181 / 45 / 49
+  Anciens combattants et mémoire : 178 / 28 / 38
   Éducation : 200 / 36 / 55
   Recherche et université : 201 / 24 / 34
   Culture : 200 / 22 / 27
