@@ -1,10 +1,10 @@
-Cartes avec au moins une commission : 3282 ; périodes après fusion : 14996
+Cartes avec au moins une commission : 3282 ; périodes après fusion : 15034
 Les commissions aux attributions mixtes reçoivent chaque famille nommée dans leur intitulé officiel : la commission des affaires étrangères du Sénat, qui suit aussi la défense (« affaires étrangères, défense et forces armées »), n'a dans l'export du Sénat que l'intitulé court « commission des affaires étrangères » et reçoit donc aussi la famille défense ; à l'Assemblée, la commission des affaires culturelles, familiales et sociales (2002-2009) relève de la culture et des affaires sociales, celle des affaires économiques, de l'environnement et du territoire (2002-2009) de l'économie et des territoires.
 
-Sénat : ODSEN_COMS.csv, 21445 lignes ; colonnes : Matricule | Qualité | Nom usuel | Prénom usuel | État Sénateur | Nom commission | Type commission | Id d'appartenance | Début d'appartenance | Fin d'appartenance | Id de fonction | Début de fonction | Fin de fonction | Fonction
+Sénat : ODSEN_COMS.csv, 21448 lignes ; colonnes : Matricule | Qualité | Nom usuel | Prénom usuel | État Sénateur | Nom commission | Type commission | Id d'appartenance | Début d'appartenance | Fin d'appartenance | Id de fonction | Début de fonction | Fin de fonction | Fonction
   appartenances retenues : 3403 ; matricules sans carte : 0
-Fichier lu : https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip (13790285 octets, essai 1)
-Assemblée : mandats COMPER retenus 27112 ; qualités : Membre (25283), Secrétaire (864), Vice-Président (704), Rapporteur spécial (102), Président (85), — (54), Rapporteur général (20)
+Fichier lu : https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip (13791741 octets, essai 1)
+Assemblée : mandats COMPER retenus 27163 ; qualités : Membre (25334), Secrétaire (864), Vice-Président (704), Rapporteur spécial (102), Président (85), — (54), Rapporteur général (20)
   députés non rattachés à une carte : 30
     Anne-Sophie Frigout (1991-04-11)
     Antoine Valentin (1992-10-16)
@@ -35,19 +35,19 @@ Assemblée : mandats COMPER retenus 27112 ; qualités : Membre (25283), Secréta
     Michel Rossi (1953-01-05)
     Muriel Fiol (1954-03-26)
     Yves Bur (1951-03-10)
-    Éric Gérard (1962-01-19)
+    Éric Gerard (1962-01-19)
 
 Intitulés (chambre, cartes, familles) :
   Assemblée : Commission de la défense nationale et des forces armées (784) -> defense
-  Assemblée : Commission des affaires culturelles et de l'éducation (792) -> culture-education
+  Assemblée : Commission des affaires culturelles et de l'éducation (794) -> culture-education
   Assemblée : Commission des affaires culturelles, familiales et sociales (257) -> affaires-sociales, culture-education
-  Assemblée : Commission des affaires sociales (849) -> affaires-sociales
+  Assemblée : Commission des affaires sociales (850) -> affaires-sociales
   Assemblée : Commission des affaires économiques (812) -> economie
   Assemblée : Commission des affaires économiques, de l'environnement et du territoire (250) -> economie, territoires
   Assemblée : Commission des affaires étrangères (768) -> affaires-etrangeres
-  Assemblée : Commission des finances, de l'économie générale et du contrôle budgétaire (858) -> finances, economie
-  Assemblée : Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (895) -> lois
-  Assemblée : Commission du développement durable et de l'aménagement du territoire (814) -> territoires
+  Assemblée : Commission des finances, de l'économie générale et du contrôle budgétaire (861) -> finances, economie
+  Assemblée : Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (898) -> lois
+  Assemblée : Commission du développement durable et de l'aménagement du territoire (816) -> territoires
   Sénat : Commission de l'aménagement du territoire et du développement durable (185) -> territoires
   Sénat : Commission de l'économie (233) -> economie
   Sénat : Commission de la culture (350) -> culture-education
