@@ -52567,7 +52567,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-10-01",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des affaires étrangères",
@@ -52612,7 +52612,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-17"
 }
 ],
 "10739": [
@@ -125564,7 +125564,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2024-07-20",
-"fin": "2026-12-07"
+"fin": null
 },
 {
 "commission": "Commission des finances, de l'économie générale et du contrôle budgétaire",
@@ -125629,7 +125629,7 @@
 ],
 "chambre": "Assemblée",
 "debut": "2026-12-08",
-"fin": null
+"fin": "2026-12-17"
 }
 ],
 "19667": [

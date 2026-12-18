@@ -1,4 +1,4 @@
-Portraits Wikipédia : 1 retenus, 578 écartés, sur 7871 cartes sans portrait ayant un article rattaché par identifiant officiel (8186 cartes sans portrait en tout)
+Portraits Wikipédia : 1 retenus, 579 écartés, sur 7871 cartes sans portrait ayant un article rattaché par identifiant officiel (8186 cartes sans portrait en tout)
 
 Retenus :
 S20066E	Annick Jacquemet	Annick Jacquemet (2026-06-20).jpg
@@ -582,3 +582,4 @@ S59521M	André Fosset	Tombe_d'André_Fosset_(1918–2001)_2.jpg	nom de fichier
 S59570W	Louis Espivent de La Villesboisnet de Catuelan	Blason_famille_fr_Espivent_de_la_Villesboisnet.svg	format
 S86053H	René-Pierre Signé	René-Pierre_Signé.jpg	la fiche Commons ne dit pas représenter la personne
 S92045V	Alain Vasselle	Vasselle_alain92045v_carre.jpg	la fiche Commons ne dit pas représenter la personne
+S98026T	Guy Vissac	GUY_VISSAC.webp	la fiche Commons ne dit pas représenter la personne
