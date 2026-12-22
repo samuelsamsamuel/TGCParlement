@@ -1,10 +1,11 @@
-Portraits Wikipédia : 4 retenus, 589 écartés, sur 8011 cartes sans portrait ayant un article rattaché par identifiant officiel (8327 cartes sans portrait en tout)
+Portraits Wikipédia : 5 retenus, 587 écartés, sur 8010 cartes sans portrait ayant un article rattaché par identifiant officiel (8326 cartes sans portrait en tout)
 
 Retenus :
 S19383Y	Jean-Marc Boyer	Jean-Marc Boyer.jpg
 S20066E	Annick Jacquemet	Annick Jacquemet (2026-06-20).jpg
 S21644W	Dimitri Doussot	Dimitri Doussot - Sénateur de la Haute-Saône.jpg
 S21682D	Frédéric Duché	Frédéric DUCHÉ.jpg
+S21698M	Carine Leroy	Carine LEROY.jpg
 
 Écartés :
 10025	Hector-François Préveraud de La Boutresse	Blason_Préveraud_de_Laubépierre_de_Vaumas.svg	format
@@ -230,7 +231,6 @@ S21682D	Frédéric Duché	Frédéric DUCHÉ.jpg
 13675	Georges Léonard Bonaventure de Tramecourt	Blason-argent-croix-ancrée-sable.svg	format
 13680	Humbert de Sesmaisons	Blason_famille_fr_de_Sesmaisons.svg	format
 13694	Nicolas Hauducœur	Signature_de_Nicolas_Hauducoeur.jpg	nom de fichier
-13727	Valentin Charles Hubert Malet de Coupigny	Blason_de_la_famille_Malet_de_Coupigny.png	nom de fichier
 13730	Pierre Hersart de La Villemarqué	Blason_famille_fr_Hersart_de_La_Villemarqué.svg	format
 13731	Camille-Augustin de Meaux	Blason_famille_fr_de_Meaux_2.svg	format
 13744	Nicolas d'Orglandes	Blason_Famille_fr_d'Orglandes.svg	format
@@ -434,7 +434,7 @@ S21682D	Frédéric Duché	Frédéric DUCHÉ.jpg
 17244	Claude-Denis Mater	Claude_MATER.jpg	la fiche Commons ne dit pas représenter la personne
 17246	Prosper Hochet	Père-Lachaise_-_Division_22_-_Hochet_01.jpg	nom de fichier
 17426	Auguste Stanislas Lebobe	Tombe_Auguste_Stanislas_Lebobe_Cimetière_-_Couilly-Pont-aux-Dames_(FR77)_-_2025-09-06_-_1.jpg	nom de fichier
-17432	Henri de Saignard de La Fressange	Saignard_de_la_Fressange.svg	format
+17432	Henry de Saignard de La Fressange	Saignard_de_la_Fressange.svg	format
 17440	Pierre Alexandre Fleury de Chaboulon	Père-Lachaise_-_Division_36_-_Fleury_de_Chaboulon_02.jpg	nom de fichier
 17449	Guillaume Marc Antoine Marguerite Baumes	Père-Lachaise_-_Division_49_-_Baumes_01.jpg	nom de fichier
 17450	François Garnier (homme politique)	Père-Lachaise_-_Division_33_-_Garnier_01.jpg	nom de fichier
@@ -585,7 +585,6 @@ S19916G	Bastien Coriton	Bastien_Coriton_2024.jpg	la fiche Commons ne dit pas rep
 S20062A	Laurent Somon	Laurent_Somon_2020.jpg	la fiche Commons ne dit pas représenter la personne
 S21054E	Vincent Louault	Vincent_Louault.jpg	la fiche Commons ne dit pas représenter la personne
 S21512K	Paulette Matray	Paulette_Matray_en_interview_devant_le_collège_La_Varandaine_à_Buxy,_septembre_2026.jpg	la fiche Commons ne dit pas représenter la personne
-S21698M	Carine Leroy	Carine_Leroy_à_La_Valette-du-Var.jpg	la fiche Commons ne dit pas représenter la personne
 S21720R	Thierry Suaud	Thierry_Suaud.jpg	la fiche Commons ne dit pas représenter la personne
 S57716N	Auguste Amic	Plaque_commémorative_port_de_Sain-Cyr-sur-Mer_Auguste_Amic_(Var,_France).jpg	nom de fichier
 S57721K	Hélène Édeline	HC_EDELINE_H_CIM-Gentilly_2018-05.jpg	nom de fichier

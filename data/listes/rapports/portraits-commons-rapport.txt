@@ -1,8 +1,7 @@
-Portraits Commons : 2 cartes, sur 7259 cartes sans portrait rattachées à Wikidata par identifiant officiel (7316 cartes sans portrait en tout) ; éléments sondés cette fois : 7254, restant à sonder ou en erreur : 0
+Portraits Commons : 1 cartes, sur 7257 cartes sans portrait rattachées à Wikidata par identifiant officiel (7314 cartes sans portrait en tout) ; éléments sondés cette fois : 7252, restant à sonder ou en erreur : 0
 
 Retenus :
 13736	Louis, François, Antoine Arbogast	Q2572301	Antoine Arbogast.png
-S21698M	Carine Leroy	Q141580830	Carine LEROY.jpg
 
 Écartés :
 Q1096895	Claude-Louis-Michel de Sacy - L'Esclavage des Américains et des nègres. Piece qui a concouru pour le prix de l'Académie françoise, 1775.pdf	format
