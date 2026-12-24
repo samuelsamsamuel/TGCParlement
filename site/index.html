@@ -1767,7 +1767,9 @@ function afficherPaquet(force = false){
     return;
   }
   const special = d.evenement > 0;
-  const mention = special ? `<div class="mention special"><em>Paquet spécial</em><span>un évènement garanti</span></div>` : d.reserve > 0 ? "" : `<div class="mention"><em>Offert</em></div>`;
+  // Noël (25 décembre au 6 janvier) : le paquet offert à chaque compte porte son nom
+  const j = new Date(), noel = (j.getMonth() === 11 && j.getDate() >= 25) || (j.getMonth() === 0 && j.getDate() <= 6);
+  const mention = special ? `<div class="mention special"><em>${noel ? "Paquet de Noël" : "Paquet spécial"}</em><span>un évènement garanti</span></div>` : d.reserve > 0 ? "" : `<div class="mention"><em>Offert</em></div>`;
   scene.innerHTML = `<button class="paquet${special ? " special" : ""}" id="paquet" aria-label="Ouvrir le paquet">
       <div class="corps-paquet"><div class="bordure"></div>
         <div class="logo"><strong>Hémicycle</strong><span>Parlementaires de France<br>1789&nbsp;–&nbsp;2026</span></div>
