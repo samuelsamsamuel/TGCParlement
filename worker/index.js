@@ -1320,6 +1320,34 @@ const ANNONCES = [
   // Cartes évènements (novembre 2026) : un paquet évènement offert à chaque compte (colonne paquets_evt)
   {cle: "annonce-evenements", texte: ANNONCE_EVENEMENTS, lien: null},
 ];
+// Noël 2026 (demande de l'utilisateur) : un paquet spécial, évènement garanti (paquets_evt), offert à chaque compte le
+// 25 décembre à midi à Paris (11 h UTC), une fois (clé noel-2026 de reglages) ; puis une notification à chaque joueur abonné,
+// par lots de ANNONCE_LOT, à chaque passage de la tâche planifiée (toutes les cinq minutes le 25, de 12 h à 20 h à Paris,
+// puis chaque heure), sans attendre les annonces ordinaires. NOEL_DEBUT : date d'essai pour le serveur local.
+const NOEL = {cle: "noel-2026", annonce: "annonce-noel-2026", debut: "2026-12-25T11:00:00Z",
+  texte: "Joyeux Noël ! Un paquet spécial vous attend en séance, avec une carte évènement garantie."};
+async function offrirNoel(env) {
+  if (Date.now() < Date.parse(env.NOEL_DEBUT || NOEL.debut)) return;
+  const fait = await env.DB.prepare("SELECT valeur FROM reglages WHERE cle = ?").bind(NOEL.cle).first();
+  if (!fait) {
+    // paquet et marque dans le même lot : jamais deux fois, même si deux passages se croisent (INSERT d'abord, sans OR IGNORE)
+    await env.DB.batch([
+      env.DB.prepare("INSERT INTO reglages (cle, valeur) VALUES (?, ?)").bind(NOEL.cle, maintenant()),
+      env.DB.prepare("UPDATE joueurs SET paquets_evt = paquets_evt + 1"),
+    ]).catch(e => console.error("noël", e));
+  }
+  const etape = await env.DB.prepare("SELECT valeur FROM reglages WHERE cle = ?").bind(NOEL.annonce).first();
+  if (etape?.valeur === "fini") return;
+  const dernier = Number(etape?.valeur || 0);
+  const r = (await env.DB.prepare("SELECT DISTINCT joueur FROM abonnements WHERE (buvette = 1 OR reserve = 1) AND joueur > ? ORDER BY joueur LIMIT ?")
+    .bind(dernier, ANNONCE_LOT).all()).results;
+  await env.DB.prepare("INSERT INTO reglages (cle, valeur) VALUES (?, ?) ON CONFLICT (cle) DO UPDATE SET valeur = excluded.valeur")
+    .bind(NOEL.annonce, r.length < ANNONCE_LOT ? "fini" : String(r[r.length - 1].joueur)).run();
+  for (const {joueur} of r) {
+    const genre = (await env.DB.prepare("SELECT 1 FROM abonnements WHERE joueur = ? AND buvette = 1").bind(joueur).first()) ? "buvette" : "reserve";
+    await notifier(env, joueur, NOEL.texte, genre, null).catch(e => console.error("annonce noël", e));
+  }
+}
 async function annoncerGouvernement(env) {
   const heure = Number(new Intl.DateTimeFormat("fr-FR", {timeZone: "Europe/Paris", hour: "numeric", hourCycle: "h23"}).format(new Date()));
   if (!env.ANNONCE_TOUTE_HEURE && (heure < 10 || heure >= 20)) return;
@@ -1860,7 +1888,9 @@ export default {
   },
   async scheduled(evenement, env, ctx) {
     const e = Object.assign(Object.create(env), {ctx});
-    ctx.waitUntil(surveillerReserves(e).then(() => expirerDuels(e)).then(() => expirerParties(e)).then(() => annoncerGouvernement(e)));
+    // passages rapprochés du 25 décembre (wrangler.jsonc) : le seul cadeau de Noël
+    if (evenement.cron && evenement.cron !== "17 * * * *") return ctx.waitUntil(offrirNoel(e).catch(x => console.error("noël", x)));
+    ctx.waitUntil(offrirNoel(e).catch(x => console.error("noël", x)).then(() => surveillerReserves(e)).then(() => expirerDuels(e)).then(() => expirerParties(e)).then(() => annoncerGouvernement(e)));
   },
 };
 async function repondre(requete, env, ctx, url) {

@@ -24,6 +24,7 @@
     }
   ],
   // Toutes les heures : notification « réserve pleine » aux joueurs abonnés (surveillerReserves)
-  "triggers": { "crons": ["17 * * * *"] },
+  // Le 25 décembre, de 11 h à 18 h 55 UTC (midi à 20 h à Paris), toutes les cinq minutes : paquet et notification de Noël (offrirNoel)
+  "triggers": { "crons": ["17 * * * *", "*/5 11-18 25 12 *"] },
   "observability": { "enabled": true }
 }
