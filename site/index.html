@@ -347,6 +347,32 @@ main{max-width:1120px;margin:0 auto;padding:1.5rem 1rem 4rem}
 .paquet .mention.special span{display:block;margin-top:.3em;font-size:.8rem;color:#f5dc8e}
 .paquet.special .mention em{background:linear-gradient(90deg,#f5dc8e,#c9a24a);color:#2b1a08}
 .cases i.special{background:linear-gradient(135deg,#f5dc8e,#8a6a1c);border-color:#fff3c4;box-shadow:0 0 6px rgba(245,220,142,.8)}
+/* Paquet de Noël (25 décembre au 6 janvier, demande de l'utilisateur) : papier rouge pailleté de neige, ruban vert liseré d'or
+   en croix, soudures vertes, cartes de l'éventail rouges et vertes, flocons qui tombent sur le paquet et autour */
+.paquet.noel .corps-paquet{background:
+    linear-gradient(115deg,transparent 30%,rgba(255,255,255,.32) 42%,transparent 54%) 0 0/250% 100%,
+    radial-gradient(circle,rgba(255,255,255,.22) 0 1.4px,transparent 1.9px) 0 0/19px 19px,
+    radial-gradient(circle,rgba(255,255,255,.14) 0 1px,transparent 1.4px) 9px 11px/23px 23px,
+    radial-gradient(circle at 50% 40%,#d8303a,#8c0e16 78%);animation:brillance 3s linear infinite}
+.paquet.noel .bordure{border-color:#fff;box-shadow:0 0 0 3px #1d6a3a,0 0 0 5px #f5dc8e,0 0 16px rgba(255,255,255,.35)}
+.paquet.noel .soudure{background:repeating-linear-gradient(90deg,#17552e 0 3px,#2f8f52 3px 6px)}
+.paquet.noel .ruban{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent calc(50% - 9%),#f5dc8e calc(50% - 9%) calc(50% - 7.5%),#1d6a3a calc(50% - 7.5%) calc(50% + 7.5%),#f5dc8e calc(50% + 7.5%) calc(50% + 9%),transparent calc(50% + 9%)),
+    linear-gradient(180deg,transparent 60%,#f5dc8e 60% 61.2%,#1d6a3a 61.2% 70.8%,#f5dc8e 70.8% 72%,transparent 72%)}
+.paquet.noel .eventail i:nth-child(1){background:repeating-linear-gradient(135deg,#1d6a3a 0 7px,#2f8f52 7px 14px);border-color:#f5dc8e}
+.paquet.noel .eventail i:nth-child(2){background:repeating-linear-gradient(45deg,#b3121b 0 7px,#fff 7px 9px,#b3121b 9px 16px);border-color:#f5dc8e}
+.paquet.noel .logo strong{text-shadow:0 2px 0 #1d6a3a,0 0 18px rgba(255,255,255,.7)}
+.paquet.noel .logo span{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.8),0 0 8px rgba(140,14,22,.9)}
+.paquet.noel .mention.special em{background:linear-gradient(90deg,#1d6a3a,#2f8f52);color:#fff;box-shadow:0 0 0 1.5px #f5dc8e}
+.paquet.noel .mention.special span{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.paquet .neige{position:absolute;inset:-8% -25% -4%;pointer-events:none;overflow:hidden}
+.paquet .corps-paquet .neige{inset:0}
+.paquet .neige i{position:absolute;top:-8%;left:var(--x);font-style:normal;font-size:var(--t);line-height:1;color:#fff;opacity:.9;text-shadow:0 0 6px rgba(255,255,255,.8);
+  animation:flocon var(--d) linear var(--r) infinite}
+@keyframes flocon{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(12px,55vh) rotate(160deg)}100%{transform:translate(-6px,110vh) rotate(320deg);opacity:.2}}
+.cases i.special.noel{background:linear-gradient(135deg,#d8303a 0 45%,#1d6a3a 45%);border-color:#f5dc8e}
+:root[data-theme="clair"] .paquet.noel .mention,:root[data-theme="clair"] .paquet.noel .logo{color:#fff}
+@media (prefers-reduced-motion:reduce){.paquet .neige{display:none}}
 /* Un évènement dans le paquet : une lumière d'or s'échappe de la déchirure */
 .paquet .lueur{position:absolute;left:-20%;right:-20%;top:-6%;height:40%;pointer-events:none;opacity:0;
   background:radial-gradient(ellipse at 50% 60%,rgba(255,240,190,.95),rgba(230,197,106,.55) 30%,transparent 65%)}
@@ -1668,8 +1694,8 @@ function majCompteur(){
   const prochain = d.reserve >= d.max ? "Réserve pleine : ouvrez un paquet pour qu'elle se remplisse à nouveau."
     : d.prochain ? `Prochain paquet dans ${delai(d.prochain - Date.now())}, un toutes les 30 minutes.` : "";
   document.getElementById("restants").innerHTML = `<p class="nombre">${d.total ? `<b>${d.total}</b> ${d.total > 1 ? "paquets à ouvrir" : "paquet à ouvrir"}` : "Suspension de séance"}</p>
-    <div class="cases" aria-hidden="true">${Array.from({length: d.max}, (_, k) => `<i class="${k < d.reserve ? "plein" : ""}"></i>`).join("")}${d.offerts ? Array.from({length: Math.min(d.offerts, 8)}, () => `<i class="offert"></i>`).join("") : ""}${d.evenement ? Array.from({length: Math.min(d.evenement, 3)}, () => `<i class="special"></i>`).join("") : ""}</div>
-    <p class="detail-reserve">Réserve : ${d.reserve} sur ${d.max}${d.offerts ? ` · ${pluriel(d.offerts, "paquet offert", "paquets offerts")} en plus` : ""}${d.evenement ? ` · ${pluriel(d.evenement, "paquet spécial", "paquets spéciaux")} avec un évènement garanti` : ""}</p>
+    <div class="cases" aria-hidden="true">${Array.from({length: d.max}, (_, k) => `<i class="${k < d.reserve ? "plein" : ""}"></i>`).join("")}${d.offerts ? Array.from({length: Math.min(d.offerts, 8)}, () => `<i class="offert"></i>`).join("") : ""}${d.evenement ? Array.from({length: Math.min(d.evenement, 3)}, () => `<i class="special${periodeNoel() ? " noel" : ""}"></i>`).join("") : ""}</div>
+    <p class="detail-reserve">Réserve : ${d.reserve} sur ${d.max}${d.offerts ? ` · ${pluriel(d.offerts, "paquet offert", "paquets offerts")} en plus` : ""}${d.evenement ? ` · ${pluriel(d.evenement, periodeNoel() ? "paquet de Noël" : "paquet spécial", periodeNoel() ? "paquets de Noël" : "paquets spéciaux")} avec un évènement garanti` : ""}</p>
     ${prochain ? `<p class="detail-reserve">${prochain}</p>` : ""}`;
   const infos = [];
   if (d.echangeables) infos.push(`<span>Vos voix permettent d'échanger <b>${pluriel(d.echangeables, "paquet")}</b></span>`);
@@ -1748,6 +1774,8 @@ setInterval(() => {
 }, 30000);
 // Un paquet en cours (déchiré ou carte affichée) n'est jamais remplacé, sauf par ses propres boutons (force) : réclamer
 // un objectif ou dissoudre ailleurs pendant l'ouverture ne le fait plus disparaître ; le récapitulatif, lui, peut céder la place
+// Noël (25 décembre au 6 janvier) : le paquet évènement offert devient le paquet de Noël
+function periodeNoel(){ const j = new Date(); return (j.getMonth() === 11 && j.getDate() >= 25) || (j.getMonth() === 0 && j.getDate() <= 6); }
 function afficherPaquet(force = false){
   if (force) finirEntreeEvt();
   majCompteur();
@@ -1766,12 +1794,12 @@ function afficherPaquet(force = false){
     document.getElementById("voir").addEventListener("click", () => allerA("collection"));
     return;
   }
-  const special = d.evenement > 0;
-  // Noël (25 décembre au 6 janvier) : le paquet offert à chaque compte porte son nom
-  const j = new Date(), noel = (j.getMonth() === 11 && j.getDate() >= 25) || (j.getMonth() === 0 && j.getDate() <= 6);
+  const special = d.evenement > 0, noel = special && periodeNoel();
+  // flocons : tailles, positions, durées et départs variés (dans le paquet, et autour de lui)
+  const neige = n => `<div class="neige" aria-hidden="true">${Array.from({length: n}, () => `<i style="--x:${(Math.random() * 100).toFixed(1)}%;--t:${(8 + Math.random() * 12).toFixed(0)}px;--d:${(5 + Math.random() * 6).toFixed(1)}s;--r:-${(Math.random() * 10).toFixed(1)}s">❄</i>`).join("")}</div>`;
   const mention = special ? `<div class="mention special"><em>${noel ? "Paquet de Noël" : "Paquet spécial"}</em><span>un évènement garanti</span></div>` : d.reserve > 0 ? "" : `<div class="mention"><em>Offert</em></div>`;
-  scene.innerHTML = `<button class="paquet${special ? " special" : ""}" id="paquet" aria-label="Ouvrir le paquet">
-      <div class="corps-paquet"><div class="bordure"></div>
+  scene.innerHTML = `<button class="paquet${special ? " special" : ""}${noel ? " noel" : ""}" id="paquet" aria-label="Ouvrir le paquet">
+      ${noel ? neige(16) : ""}<div class="corps-paquet">${noel ? `<div class="ruban"></div>${neige(10)}` : ""}<div class="bordure"></div>
         <div class="logo"><strong>Hémicycle</strong><span>Parlementaires de France<br>1789&nbsp;–&nbsp;2026</span></div>
         <div class="eventail"><i></i><i></i><i><b>H</b></i></div>${mention}</div>
       <div class="soudure haut"></div><div class="ligne-ouverture"></div><div class="soudure bas"></div><div class="lueur"></div>
