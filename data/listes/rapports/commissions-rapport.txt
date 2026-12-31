@@ -1,53 +1,16 @@
-Cartes avec au moins une commission : 3282 ; périodes après fusion : 15034
+Cartes avec au moins une commission : 1292 ; périodes après fusion : 2167
 Les commissions aux attributions mixtes reçoivent chaque famille nommée dans leur intitulé officiel : la commission des affaires étrangères du Sénat, qui suit aussi la défense (« affaires étrangères, défense et forces armées »), n'a dans l'export du Sénat que l'intitulé court « commission des affaires étrangères » et reçoit donc aussi la famille défense ; à l'Assemblée, la commission des affaires culturelles, familiales et sociales (2002-2009) relève de la culture et des affaires sociales, celle des affaires économiques, de l'environnement et du territoire (2002-2009) de l'économie et des territoires.
 
 Sénat : ODSEN_COMS.csv, 21492 lignes ; colonnes : Matricule | Qualité | Nom usuel | Prénom usuel | État Sénateur | Nom commission | Type commission | Id d'appartenance | Début d'appartenance | Fin d'appartenance | Id de fonction | Début de fonction | Fin de fonction | Fonction
   appartenances retenues : 3403 ; matricules sans carte : 0
-Fichier lu : https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip (13795622 octets, essai 1)
-Assemblée : mandats COMPER retenus 27220 ; qualités : Membre (25385), Secrétaire (867), Vice-Président (707), Rapporteur spécial (102), Président (85), — (54), Rapporteur général (20)
-  députés non rattachés à une carte : 30
-    Anne-Sophie Frigout (1991-04-11)
-    Antoine Valentin (1992-10-16)
-    Augustin Bonrepaux (1936-08-11)
-    Benoit Gilhet (1970-11-20)
-    Bernard Debré (1944-09-30)
-    Caroline Estève Devaux (1981-12-03)
-    Christine Marin (1951-04-09)
-    Daniel Garrigue (1948-04-04)
-    David Duizidou-Agest (1967-12-05)
-    Emmanuel Riotte (1962-03-31)
-    Fabien Limonta (1946-12-26)
-    Georges Siffredi (1956-07-28)
-    Henri Houdouin (1937-01-19)
-    Hélène Tanguy (1949-06-26)
-    Isabelle Delyon (1955-08-03)
-    Isabelle Vasseur (1959-04-10)
-    Jacqueline Fraysse (1947-02-25)
-    Jean-Jacques Descamps (1935-03-23)
-    Jean-Pierre Pont (1950-05-09)
-    Laurence Gardet (1969-06-01)
-    Ludovic Loquet (1965-02-04)
-    Marie-Josée Roig (1938-05-12)
-    Marie-Philippe Lubet (1957-09-06)
-    Melouka Hadj-Mimoune (1960-04-27)
-    Michel Dasseux (1936-07-23)
-    Michel Diefenbacher (1947-07-15)
-    Michel Rossi (1953-01-05)
-    Muriel Fiol (1954-03-26)
-    Yves Bur (1951-03-10)
-    Éric Gerard (1962-01-19)
+https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip : essai 1 interrompu (BadZipFile)
+https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip : essai 2 interrompu (BadZipFile)
+https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip : essai 3 interrompu (BadZipFile)
+https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip : essai 4 interrompu (BadZipFile)
+https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip : essai 5 interrompu (BadZipFile)
+Assemblée : historique AMO30 indisponible
 
 Intitulés (chambre, cartes, familles) :
-  Assemblée : Commission de la défense nationale et des forces armées (784) -> defense
-  Assemblée : Commission des affaires culturelles et de l'éducation (794) -> culture-education
-  Assemblée : Commission des affaires culturelles, familiales et sociales (257) -> affaires-sociales, culture-education
-  Assemblée : Commission des affaires sociales (850) -> affaires-sociales
-  Assemblée : Commission des affaires économiques (812) -> economie
-  Assemblée : Commission des affaires économiques, de l'environnement et du territoire (250) -> economie, territoires
-  Assemblée : Commission des affaires étrangères (768) -> affaires-etrangeres
-  Assemblée : Commission des finances, de l'économie générale et du contrôle budgétaire (861) -> finances, economie
-  Assemblée : Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (898) -> lois
-  Assemblée : Commission du développement durable et de l'aménagement du territoire (816) -> territoires
   Sénat : Commission de l'aménagement du territoire et du développement durable (185) -> territoires
   Sénat : Commission de l'économie (233) -> economie
   Sénat : Commission de la culture (350) -> culture-education

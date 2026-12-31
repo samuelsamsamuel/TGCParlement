@@ -644,13 +644,7 @@
 "fonction": "Ministre d'Etat, ministre des outre-mer",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre d’État, ministre des Outre-mer",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
+"fin": null
 }
 ],
 "1562": [
@@ -728,13 +722,7 @@
 "fonction": "Ministre d'Etat, ministre de l'éducation nationale, de l'enseignement supérieur et de la recherche",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre d’État, ministre de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
+"fin": null
 }
 ],
 "19016": [
@@ -836,7 +824,7 @@
 "fonction": "Premier ministre",
 "liste": "chef-gouvernement",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "3874": [
@@ -7875,12 +7863,6 @@
 "liste": "ministre",
 "debut": "2010-03-22",
 "fin": "2010-11-13"
-},
-{
-"fonction": "Ministre de l’Aménagement du territoire, de la Décentralisation et du Logement",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
 }
 ],
 "11024": [
@@ -7972,18 +7954,6 @@
 "fonction": "Ministre du travail, de la santé, des solidarités et des familles",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre du Travail, de la Santé, des Solidarités, des Familles, de l’Autonomie et des Personnes handicapées",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre des Armées et des Anciens combattants",
-"liste": "ministre",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -8013,12 +7983,6 @@
 "liste": "secretaire-etat",
 "debut": "2004-03-31",
 "fin": "2005-05-31"
-},
-{
-"fonction": "Ministre délégué auprès du ministre de l’Europe et des Affaires étrangères, chargé du Commerce extérieur et de l’Attractivité",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
 }
 ],
 "1213": [
@@ -8290,7 +8254,7 @@
 "fonction": "Ministre déléguée auprès du ministre de l'aménagement du territoire et de la décentralisation, chargée du logement",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "13402": [
@@ -8405,12 +8369,6 @@
 "liste": "ministre",
 "debut": "2022-05-20",
 "fin": "2024-07-16"
-},
-{
-"fonction": "Ministre d’État, ministre des Armées et des Anciens combattants",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
 }
 ],
 "S09001P": [
@@ -8980,7 +8938,7 @@
 "fonction": "Ministre de l'aménagement du territoire et de la décentralisation",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "7480": [
@@ -9352,18 +9310,6 @@
 "fonction": "Ministre d'Etat, garde des sceaux, ministre de la justice",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre d’État, garde des Sceaux, ministre de la Justice",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Garde des Sceaux, ministre de la Justice",
-"liste": "ministre",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -9476,19 +9422,13 @@
 "fonction": "Ministre des armées",
 "liste": "ministre",
 "debut": "2022-05-20",
-"fin": "2025-09-09"
+"fin": null
 },
 {
 "fonction": "Ministre des armées et des anciens combattants",
 "liste": "ministre",
 "debut": "2024-09-21",
 "fin": "2024-12-05"
-},
-{
-"fonction": "Premier ministre",
-"liste": "chef-gouvernement",
-"debut": "2025-09-10",
-"fin": null
 }
 ],
 "19182": [
@@ -9682,13 +9622,7 @@
 "fonction": "Ministre de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre de la Transition écologique, de la Biodiversité, de la Forêt, de la Mer et de la Pêche",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
+"fin": null
 }
 ],
 "19391": [
@@ -9728,19 +9662,7 @@
 "fonction": "Ministre déléguée auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargée des comptes publics",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre des Comptes publics",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre de l’Action et des Comptes publics",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": "2026-02-21"
+"fin": null
 }
 ],
 "19125": [
@@ -10018,12 +9940,6 @@
 "fonction": "Ministre de l'Europe et des affaires étrangères",
 "liste": "ministre",
 "debut": "2024-09-21",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre de l’Europe et des Affaires étrangères",
-"liste": "ministre",
-"debut": "2025-10-05",
 "fin": null
 }
 ],
@@ -10039,18 +9955,6 @@
 "liste": "ministre",
 "debut": "2024-02-08",
 "fin": "2024-07-16"
-},
-{
-"fonction": "Ministre de l’Économie, des Finances et de la Souveraineté industrielle et énergétique",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
 }
 ],
 "19155": [
@@ -10142,7 +10046,7 @@
 "fonction": "Ministre déléguée auprès du ministre des armées, chargée de la mémoire et des anciens combattants",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19995": [
@@ -10164,18 +10068,6 @@
 "fonction": "Ministre déléguée auprès du Premier ministre, chargée de l'égalité entre les femmes et les hommes et de la lutte contre les discriminations",
 "liste": "ministre",
 "debut": "2024-01-11",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre déléguée auprès du Premier ministre, chargée de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations, porte-parole du Gouvernement",
-"liste": "chef-gouvernement",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre déléguée auprès du Premier ministre, chargée de l’Égalité entre les femmes et les hommes et de la Lutte contre les discriminations",
-"liste": "chef-gouvernement",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -10227,12 +10119,6 @@
 "liste": "secretaire-etat",
 "debut": "2024-02-08",
 "fin": "2024-07-16"
-},
-{
-"fonction": "Ministre déléguée auprès du ministre du Travail et des Solidarités et du ministre de l’Éducation nationale, chargée de l’Enseignement et de la Formation professionnels et de l’Apprentissage",
-"liste": "ministre",
-"debut": "2026-02-27",
-"fin": null
 }
 ],
 "19816": [
@@ -10307,12 +10193,6 @@
 "liste": "ministre",
 "debut": "2024-09-21",
 "fin": "2024-12-05"
-},
-{
-"fonction": "Ministre des Sports, de la Jeunesse et de la Vie associative",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": null
 }
 ],
 "5273": [
@@ -10334,13 +10214,7 @@
 "fonction": "Ministre d'Etat, ministre de l'intérieur",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre d’État, ministre de l’Intérieur",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
+"fin": null
 }
 ],
 "19169": [
@@ -10378,18 +10252,6 @@
 "fonction": "Ministre de l'agriculture et de la souveraineté alimentaire",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre de l’Agriculture et de la Souveraineté alimentaire",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre de l’Agriculture, de l’Agro-alimentaire et de la Souveraineté alimentaire",
-"liste": "ministre",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -10404,7 +10266,7 @@
 "fonction": "Ministre déléguée auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargée du travail et de l'emploi",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "18445": [
@@ -10426,7 +10288,7 @@
 "fonction": "Ministre délégué auprès du ministre d'Etat, ministre de l'intérieur",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19371": [
@@ -10440,7 +10302,7 @@
 "fonction": "Ministre délégué auprès du ministre de l'Europe et des affaires étrangères, chargé du commerce extérieur et des Français de l'étranger",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19674": [
@@ -10454,12 +10316,6 @@
 "fonction": "Ministre déléguée auprès du ministre de l'Europe et des affaires étrangères, chargé de l'Europe",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre délégué auprès du ministre de l’Europe et des Affaires étrangères, chargé de l’Europe",
-"liste": "ministre",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -10474,7 +10330,7 @@
 "fonction": "Ministre déléguée auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargée du tourisme",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19592": [
@@ -10482,13 +10338,7 @@
 "fonction": "Ministre déléguée auprès du Premier ministre, porte-parole du Gouvernement",
 "liste": "ministre",
 "debut": "2024-09-21",
-"fin": "2026-02-26"
-},
-{
-"fonction": "Ministre déléguée, porte-parole du Gouvernement auprès du Premier ministre et ministre déléguée, chargée de l’Énergie auprès du ministre de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique",
-"liste": "chef-gouvernement",
-"debut": "2026-02-26",
-"fin": null
+"fin": "2024-12-05"
 }
 ],
 "S21090J": [
@@ -10510,12 +10360,6 @@
 "fonction": "Ministre déléguée auprès du ministre de l'aménagement du territoire et de la décentralisation, chargée de la ruralité",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre de l’Aménagement du territoire et de la Décentralisation",
-"liste": "ministre",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -10538,7 +10382,7 @@
 "fonction": "Ministre déléguée auprès du Premier ministre, porte-parole du Gouvernement",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19172": [
@@ -10560,7 +10404,7 @@
 "fonction": "Ministre délégué auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargé de l'industrie et de l'énergie",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19775": [
@@ -10606,13 +10450,7 @@
 "fonction": "Ministre déléguée auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargée de l'autonomie et du handicap",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre déléguée auprès de la ministre de la Santé, des Familles, de l’Autonomie et des Personnes handicapées, chargée de l’Autonomie et des Personnes handicapées",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": "2026-02-26"
+"fin": null
 }
 ],
 "18476": [
@@ -10620,7 +10458,7 @@
 "fonction": "Ministre de l'action publique, de la fonction publique et de la simplification",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19288": [
@@ -10628,7 +10466,7 @@
 "fonction": "Ministre déléguée auprès du Premier ministre, chargé des relations avec le Parlement",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "19751": [
@@ -10636,7 +10474,7 @@
 "fonction": "Ministre délégué auprès de la ministre du travail, de la santé, de la solidarité et des familles, chargé de la santé et de l'accès aux soins",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "18473": [
@@ -10644,7 +10482,7 @@
 "fonction": "Ministre déléguée auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargée du commerce, de l'artisanat, des petites et moyennes entreprises et de l'économie sociale et solidaire",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "S20136B": [
@@ -10652,12 +10490,6 @@
 "fonction": "Ministre délégué auprès du ministre de l'aménagement du territoire et de la décentralisation, chargé des transports",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre des Transports",
-"liste": "ministre",
-"debut": "2025-10-05",
 "fin": null
 }
 ],
@@ -10666,120 +10498,6 @@
 "fonction": "Ministre délégué auprès du ministre de l'Europe et des affaires étrangères, chargé de la francophonie et des partenariats internationaux",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-}
-],
-"19600": [
-{
-"fonction": "Ministre déléguée auprès du ministre de l’Europe et des Affaires étrangères, chargée de la Francophonie, des Partenariats internationaux et des Français de l’étranger",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"19698": [
-{
-"fonction": "Ministre déléguée auprès du ministre de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique, chargée de l’Intelligence artificielle et du Numérique",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"19512": [
-{
-"fonction": "Ministre déléguée auprès de la ministre de la Santé, des Familles, de l’Autonomie et des Personnes handicapées, chargée de l’Autonomie et des Personnes handicapées",
-"liste": "ministre",
-"debut": "2026-02-27",
-"fin": null
-}
-],
-"19949": [
-{
-"fonction": "Ministre de la Ville et du Logement",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"18426": [
-{
-"fonction": "Ministre délégué auprès de la ministre de l’Aménagement du territoire et de la Décentralisation, chargé de la Ruralité",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": "2026-09-22"
-}
-],
-"19757": [
-{
-"fonction": "Ministre délégué auprès du Premier ministre, chargé des Relations avec le Parlement",
-"liste": "chef-gouvernement",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"19297": [
-{
-"fonction": "Ministre de la Transformation et de la Fonction publiques, de l’Intelligence artificielle et du Numérique",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre des Outre-mer",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"19558": [
-{
-"fonction": "Ministre délégué auprès de la ministre de l’Action et des Comptes publics, chargé de la Fonction publique et de la Réforme de l’État",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": "2026-02-26"
-},
-{
-"fonction": "Ministre de l’Action et des Comptes publics",
-"liste": "ministre",
-"debut": "2026-02-26",
-"fin": null
-}
-],
-"19704": [
-{
-"fonction": "Ministre délégué auprès du Premier ministre, chargé des Relations avec le Parlement",
-"liste": "chef-gouvernement",
-"debut": "2025-10-05",
-"fin": "2025-10-10"
-},
-{
-"fonction": "Ministre délégué auprès de la ministre de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature, chargé de la Transition écologique",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"19897": [
-{
-"fonction": "Ministre délégué auprès du ministre de l’Intérieur",
-"liste": "ministre",
-"debut": "2026-02-27",
-"fin": null
-}
-],
-"20041": [
-{
-"fonction": "Ministre délégué auprès du ministre de l’Économie, des Finances et de la Souveraineté industrielle, énergétique et numérique, chargé de l’Industrie",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"19358": [
-{
-"fonction": "Ministre de la Santé, des Familles, de l’Autonomie et des Personnes handicapées",
-"liste": "ministre",
-"debut": "2025-10-13",
 "fin": null
 }
 ],
@@ -15352,13 +15070,7 @@
 "fonction": "Ministre de la culture",
 "liste": "ministre",
 "debut": "2024-01-11",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre de la Culture",
-"liste": "ministre",
-"debut": "2025-10-05",
-"fin": "2026-02-26"
+"fin": null
 }
 ],
 "G-albanel-christine": [
@@ -15642,7 +15354,7 @@
 "fonction": "Ministre déléguée auprès du ministre de l'aménagement du territoire et de la décentralisation, chargée de la ville",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "G-hulot-nicolas": [
@@ -15837,12 +15549,6 @@
 "liste": "secretaire-etat",
 "debut": "2018-10-16",
 "fin": "2020-07-03"
-},
-{
-"fonction": "Ministre de l’Intérieur",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
 }
 ],
 "G-wargon-emmanuelle": [
@@ -16106,7 +15812,7 @@
 "fonction": "Ministre déléguée auprès du ministre de l'économie, des finances et de la souveraineté industrielle et numérique, chargée de l'intelligence artificielle et du numérique",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "G-lombard-eric": [
@@ -16114,7 +15820,7 @@
 "fonction": "Ministre de l'économie, des finances et de la souveraineté industrielle et numérique",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "G-barsacq-marie": [
@@ -16122,7 +15828,7 @@
 "fonction": "Ministre des sports, de la jeunesse et de la vie associative",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
+"fin": null
 }
 ],
 "G-baptiste-philippe": [
@@ -16130,76 +15836,6 @@
 "fonction": "Ministre délégué auprès de la ministre d'Etat, ministre de l'éducation nationale, de l'enseignement supérieur et de la recherche, chargé de l'enseignement supérieur et de la recherche",
 "liste": "ministre",
 "debut": "2024-12-13",
-"fin": "2025-09-09"
-},
-{
-"fonction": "Ministre de l’Enseignement supérieur, de la Recherche et de l’Espace",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-geffray-edouard": [
-{
-"fonction": "Ministre de l’Éducation nationale",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-barbut-monique": [
-{
-"fonction": "Ministre de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-vedrenne-marie-pierre": [
-{
-"fonction": "Ministre déléguée auprès du ministre de l’Intérieur",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-chabaud-catherine": [
-{
-"fonction": "Ministre déléguée auprès de la ministre de la Transition écologique, de la Biodiversité et des Négociations internationales sur le climat et la nature, chargée de la Mer et de la Pêche",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-farandou-jean-pierre": [
-{
-"fonction": "Ministre du Travail et des Solidarités",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-papin-serge": [
-{
-"fonction": "Ministre des Petites et moyennes entreprises, du Commerce, de l’Artisanat, du Tourisme et du Pouvoir d’achat",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-rufo-alice": [
-{
-"fonction": "Ministre déléguée auprès de la ministre des Armées et des Anciens combattants",
-"liste": "ministre",
-"debut": "2025-10-13",
-"fin": null
-}
-],
-"G-pegard-catherine": [
-{
-"fonction": "Ministre de la Culture",
-"liste": "ministre",
-"debut": "2026-02-27",
 "fin": null
 }
 ],

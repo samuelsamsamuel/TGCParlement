@@ -1,10 +1,10 @@
-Fiches lues : {200: 18062, 404: 3} ; cartes produites : 20421, dont 2359 sénateurs absents de Sycomore ; plus 181 cartes hors catégorie (Gouvernement sans mandat parlementaire)
+Fiches lues : {200: 18062, 404: 3} ; cartes produites : 20421, dont 2359 sénateurs absents de Sycomore ; plus 173 cartes hors catégorie (Gouvernement sans mandat parlementaire)
 
 Distinctions calculées :
   deux-chambres : 1651
   1789 : 1317
   convention : 905
-  ministre : 679
+  ministre : 657
   secretaire-etat : 496
   bureau-secretaire : 224
   bureau-vp-questeur : 147
@@ -14,7 +14,7 @@ Distinctions calculées :
   presidence-groupe : 90
   compagnon-liberation : 78
   quatre-vingts : 70
-  chef-gouvernement : 50
+  chef-gouvernement : 45
   femmes-1945 : 33
   pantheon : 29
   rapporteur-general : 24
@@ -27,20 +27,20 @@ Distinctions calculées :
   presidence-an-courte : 3
   chef-etat-interim : 1
 
-Scores (grille équilibrée) : maximum 146.3 ; 10e 101.8 ; 100e 62.5 ; 1000e 30.2 ; médiane 7.7
-Cartes à égalité au score maximal : 1 ; scores distincts parmi les 100 premières : 85
+Scores (grille équilibrée) : maximum 146.3 ; 10e 101.8 ; 100e 61.5 ; 1000e 30.1 ; médiane 7.7
+Cartes à égalité au score maximal : 1 ; scores distincts parmi les 100 premières : 86
 
-Cartes en exercice : 907
-Cartes par époque : Libération et IVe République 1272, Ve République 5776, IIIe République 5410, IIe République et Second Empire 1549, Monarchies constitutionnelles 2484, Révolution et Empire 3930, None 181
+Cartes en exercice : 902
+Cartes par époque : Libération et IVe République 1272, Ve République 5776, IIIe République 5410, IIe République et Second Empire 1549, Monarchies constitutionnelles 2484, Révolution et Empire 3930, None 173
 
 Répartition des raretés :
   mythique : 99
-  legendaire : 452
-  epique : 1137
-  rare : 2627
-  peu-commune : 6452
+  legendaire : 453
+  epique : 1134
+  rare : 2624
+  peu-commune : 6457
   commune : 9654
-  hors-categorie : 180
+  hors-categorie : 172
 
 Mandats de député par régime et législature :
   Assemblée Nationale | None : 873
