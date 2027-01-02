@@ -1,4 +1,4 @@
-Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8741186 octets ; export_sens.sql (61470625 octets, 2027-1-1)
+Archive https://data.senat.fr/data/senateurs/export_sens.zip : 8741195 octets ; export_sens.sql (61473622 octets, 2027-1-2)
 
 # 95 tables
   activite                     43941 lignes  Table des activités des Sénateurs faisant l'objet d'un relevé de présences

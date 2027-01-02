@@ -1,4 +1,4 @@
-Portraits Wikipédia : 2 retenus, 579 écartés, sur 7855 cartes sans portrait ayant un article rattaché par identifiant officiel (8168 cartes sans portrait en tout)
+Portraits Wikipédia : 2 retenus, 578 écartés, sur 7843 cartes sans portrait ayant un article rattaché par identifiant officiel (8156 cartes sans portrait en tout)
 
 Retenus :
 19819	Lionel Tivoli	20260113-P1300416.jpg
@@ -370,6 +370,7 @@ S20066E	Annick Jacquemet	Annick Jacquemet (2026-06-20).jpg
 16572	Louis-Joseph Cavrois	P_vip.svg	format
 16608	Claude Ferdinand Bobillier	Tombe_de_la_famille_Bobillier_Duchet-Suchaux_-_Ancien_cimetière_de_Vesoul_-_5_avril_2024.jpg	nom de fichier
 16651	Gabriel Gratet du Bouchage	Blason-azur-griffon-or.svg	format
+16653	Gaspard-Marie Duboys	Portrait_de_Gaspard-Marie_Duboys.jpg	la fiche Commons ne dit pas représenter la personne
 16656	Joseph-Alphonse de Saignard de Choumouroux	Blason_d'azur_au_sautoir_d'or.svg	format
 16661	Pierre Louis du Cambout de Coislin	Blason_fam_fr_du_Cambout_de_Coislin.svg	format
 16672	Jean-Armand de Hercé	Blason_famille_fr_Hercé.svg	format
@@ -562,7 +563,6 @@ S0723R3	Émile Lisbonne	(Emile)_Lisbonne_(ministre_de_la_Santé_publique)_-_(pho
 S0751R3	Ernest Neuville	Signature_d'Ernest_Neuville_-_Archives_nationales_(France).png	nom de fichier
 S0757R3	Albert Parissot	HC_PARISSOT_A_CIM-Paris-PereLachaise(68)_2015-10.jpg	nom de fichier
 S0765R3	Ferdinand Jumeau	Sépulture_Ferdinand_Jumeau_cimetière_de_Nogent-le-Phaye_Eure-et-Loir_France.jpg	nom de fichier
-S08062Y	Jean-François Mayet	Mayet_jean_francois08062y_carre.jpg	la fiche Commons ne dit pas représenter la personne
 S0867R3	Émile Cassez	Tombe_d'Émile_Cassez_(1871–1948)_3.jpg	nom de fichier
 S0908R3	Robert Leneveu	Signature_de_Robert_Leneveu.jpg	nom de fichier
 S0969R3	Étienne Albert Duboys Fresney	Blason_Etienne_Duboy_Fresney.svg	format
@@ -583,4 +583,3 @@ S58039C	Pierre Jourdan (homme politique)	Laveyrune-FR-07-caveau_Jourdan-1.jpg	no
 S59521M	André Fosset	Tombe_d'André_Fosset_(1918–2001)_2.jpg	nom de fichier
 S59570W	Louis Espivent de La Villesboisnet de Catuelan	Blason_famille_fr_Espivent_de_la_Villesboisnet.svg	format
 S92045V	Alain Vasselle	Vasselle_alain92045v_carre.jpg	la fiche Commons ne dit pas représenter la personne
-S98026T	Guy Vissac	GUY_VISSAC.webp	la fiche Commons ne dit pas représenter la personne
